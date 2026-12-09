@@ -1,5 +1,10 @@
 # lodge-linkage
 
+[![PyPI](https://img.shields.io/pypi/v/lodge-linkage)](https://pypi.org/project/lodge-linkage/)
+[![Python](https://img.shields.io/pypi/pyversions/lodge-linkage)](https://pypi.org/project/lodge-linkage/)
+[![ci](https://github.com/lodge-data/lodge-linkage/actions/workflows/ci.yml/badge.svg)](https://github.com/lodge-data/lodge-linkage/actions/workflows/ci.yml)
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 Fellegi-Sunter record linkage that knows when it does not know.
 
 `lodge-linkage` finds records that describe the same real-world thing: the same
@@ -294,6 +299,17 @@ See `CHANGELOG.md`.
 [Lodge](https://lodgelabs.ai), where it scores structured records cheaply
 before anything uncertain goes to a learned model or a person. Lodge runs on
 this exact package.
+
+## From Lodge
+
+`lodge-linkage` is maintained by [Lodge](https://lodgelabs.ai), which
+runs it in production. Lodge's other open-source pieces:
+
+- [`lodge-egress`](https://github.com/lodge-data/lodge-egress): SSRF-safe outbound HTTP
+- [`lodge-verbatim`](https://github.com/lodge-data/lodge-verbatim): prove a quoted passage is really in its source
+- [`lodge-mutation-gate`](https://github.com/lodge-data/lodge-mutation-gate): fail a PR whose new guard lines no test covers
+- [`gpu-graph`](https://github.com/lodge-data/gpu-graph): million-node graphs in the browser,
+  live in the [quantum exposure map](https://quantum.lodgelabs.ai)
 
 ## License
 
